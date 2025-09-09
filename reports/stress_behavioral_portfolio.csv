@@ -1,0 +1,9 @@
+feature,uplift_low,uplift_high,low_label,high_label
+pedestrian_location,-0.005803777920278785,0.09822275218847466,pedestrian_location → P5=0.00,pedestrian_location → P95=6.00
+number_of_casualties,-0.021238873977473288,0.06130490364360514,number_of_casualties → P5=1.00,number_of_casualties → P95=3.00
+speed_limit,-0.022070175619736492,0.035375325811196213,speed_limit → P5=20.00,speed_limit → P95=70.00
+vehicle_leaving_carriageway,-0.005558791967714509,0.032303367517650304,vehicle_leaving_carriageway → P5=0.00,vehicle_leaving_carriageway → P95=3.00
+journey_purpose_of_driver,-0.015016669787909293,0.005413972828764313,journey_purpose_of_driver → P5=1.00,journey_purpose_of_driver → P95=6.00
+hazard_count,0.0,0.0,hazard_count → P5=0.00,hazard_count → P95=0.00
+poor_light_flag,0.0,0.0,poor_light_flag → P5=0.00,poor_light_flag → P95=0.00
+adverse_weather_flag,0.0,0.0,adverse_weather_flag → P5=0.00,adverse_weather_flag → P95=0.00

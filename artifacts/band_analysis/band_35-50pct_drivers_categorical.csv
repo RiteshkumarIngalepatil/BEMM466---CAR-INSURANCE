@@ -1,0 +1,14 @@
+feature,cramers_v
+y_pred,0.6715137249603449
+manoeuvre_impact_combo,0.45583741256115945
+road_speed_combo,0.42495198558576386
+urban_or_rural_area__x__road_type,0.41099274904521543
+vehicle_type__x__journey_purpose_of_driver,0.3805866764685948
+speed_limit,0.34035587399192874
+sex_age_combo,0.28577947050613023
+is_high_speed_area,0.2698218282382093
+weather_conditions__x__light_conditions,0.18708771133720437
+driver_imd_decile,0.1710945999049936
+is_elderly_driver,0.11626569126195009
+is_young_driver,0.09808209765426369
+direction_changed,0.069398401453809

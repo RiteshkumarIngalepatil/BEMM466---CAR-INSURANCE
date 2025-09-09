@@ -1,0 +1,8 @@
+{
+  "rows_in": 601461,
+  "rows_out": 495938,
+  "dropped_rows_no_target": 105523,
+  "severity_source_col": "accident_severity",
+  "duplicates_on_accident_id": 214583,
+  "path_out": "data/clean/train_base.parquet"
+}

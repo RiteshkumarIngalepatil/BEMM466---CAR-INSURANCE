@@ -1,0 +1,4 @@
+Scenario,Elasticity,Originations_total,Loans_total,Avg_uplift_pct
+"Model >50% (£3,022)",-1.0,108099.0,32429.7,8.1
+"Model >50% (£3,022)",-1.5,112148.5,33644.55,12.15
+"Model >50% (£3,022)",-2.0,116198.0,34859.4,16.2

@@ -1,0 +1,13 @@
+type,name,mean_delta_premium_low,ci_low_low,ci_low_up,mean_delta_premium_high,ci_high_low,ci_high_up
+univariate,pedestrian_location,-30.72,-31.67,-29.68,519.85,518.33,521.31
+univariate,number_of_casualties,-112.41,-114.43,-110.44,324.44,322.37,326.46
+univariate,speed_limit,-116.79,-117.57,-115.98,187.19,186.28,188.0
+univariate,vehicle_leaving_carriageway,-29.4,-30.24,-28.59,170.97,170.09,172.02
+univariate,journey_purpose_of_driver,-79.47,-79.96,-78.97,28.65,28.23,29.02
+univariate,hazard_count,0.0,0.0,0.0,0.0,0.0,0.0
+univariate,poor_light_flag,0.0,0.0,0.0,0.0,0.0,0.0
+univariate,adverse_weather_flag,0.0,0.0,0.0,0.0,0.0,0.0
+multivariate,Adverse driving,-173.9,-175.48,-172.28,976.42,974.25,978.21
+multivariate,Crowded/complex scene,-217.25,-219.21,-214.9,957.85,955.09,960.48
+multivariate,Bad weather,-116.79,-117.58,-115.99,187.19,186.33,188.0
+multivariate,Poor visibility,0.0,0.0,0.0,0.0,0.0,0.0

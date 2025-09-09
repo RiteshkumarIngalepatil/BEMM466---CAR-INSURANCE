@@ -1,0 +1,5 @@
+scenario,features,mean_prob_base,mean_prob_low,mean_prob_high,delta_low_pp,delta_high_pp
+Adverse driving,"speed_limit, pedestrian_location, vehicle_leaving_carriageway",0.2497059294535955,0.21684484525638184,0.43420336596843895,-3.2861084197213604,18.449743651484347
+Crowded/complex scene,"number_of_casualties, pedestrian_location, journey_purpose_of_driver",0.2497059294535955,0.20866567707500489,0.4307092419358921,-4.104025237859055,18.10033124822966
+Bad weather,"adverse_weather_flag, speed_limit",0.2497059294535955,0.22763575383385898,0.28508125526479167,-2.2070175619736494,3.5375325811196214
+Poor visibility,"poor_light_flag, hazard_count",0.2497059294535955,0.2497059294535955,0.2497059294535955,0.0,0.0
